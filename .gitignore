@@ -1,0 +1,4 @@
+pangu_weather_24.onnx
+input_data/
+output_data/
+__pycache__/
